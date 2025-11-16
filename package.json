@@ -1,0 +1,13 @@
+{
+  "name": "conver_number",
+  "version": "1.0.0",
+  "description": "TDD roman numerals converter",
+  "main": "src/conver_number.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-html-reporter": "^4.3.0"
+  }
+}
